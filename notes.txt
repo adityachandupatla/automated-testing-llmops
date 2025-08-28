@@ -1,0 +1,36 @@
+
+Rules based Eval
+
+	LLM's can be assessed on:
+
+	- Performance (speed and functionality)
+
+		Example Benchmarks:
+		- MMLU (Mean Message Length in Utterance)
+		- HellaSwag
+
+	- Effectiveness (accuracy and utility)
+
+		Example Benchmarks:
+		- HellaSwag
+		- ARC (AI2 Reasoning Challenge)
+		- WinoGrande
+
+	- Quality (user experience and reliability)
+
+		Example Benchmarks:
+		- HumanEval
+		- WinoGrande
+
+	Some clarifications on terminology:
+
+		- User experience refers to ensuring the LLM is not biased or toxic
+		- Accuracy & Reliability refers to context relevance & adherence
+
+	Common way to write rule-based eval's is to check the output of LLM and assert that it should contain/not-contain certain words based on your business domain.
+
+Model-Graded Eval
+
+	Instead of harcoding tests which check the output of an LLM, we will now leverage another LLM to perform output quality check
+
+	
